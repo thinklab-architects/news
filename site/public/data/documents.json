@@ -1,6 +1,30 @@
 {
   "documents": [
     {
+      "date": "2026-12-03",
+      "subject": "本會116年度會員證已製作完竣，即日起請向本會繳納常年會費並領取會員證，敬請...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5923",
+      "deadline": "2027-03-26",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5923/7a91de153c77e5a286df846ee9fefeae"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "公告：檢附本會「2027年度一日遊活動」活動報名簡章乙份(如附檔)，敬請各位...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5922",
+      "deadline": "2026-12-16",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5922/e378f031ecadb75a64d40162a1b58633"
+        }
+      ]
+    },
+    {
       "date": "2026-11-26",
       "subject": "主旨：本會訂於115年12月27日（星期日）舉辦電影欣賞活動，本次放映時間預...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5919",
@@ -1140,31 +1164,7 @@
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5585",
       "deadline": "2025-03-31",
       "attachments": []
-    },
-    {
-      "date": "2025-01-21",
-      "subject": "徵求有意願參與「114年度高雄市建築物公共安全檢查簽證及申報案件抽複查工作」...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5573",
-      "deadline": "2025-02-03",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5573/59bac116715c4261a6f5a40831258265"
-        }
-      ]
-    },
-    {
-      "date": "2025-01-20",
-      "subject": "公告：本會114年1月15日辦理「114年度1月份建築工地勞工安全衛生」宣導...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5572",
-      "deadline": "2025-03-31",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5572/6eb39f16f860039444a610e0b66878b9"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-01T13:19:12.764Z"
+  "updatedAt": "2026-12-02T12:04:49.259Z"
 }
