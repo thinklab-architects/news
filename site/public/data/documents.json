@@ -1,6 +1,18 @@
 {
   "documents": [
     {
+      "date": "2026-12-09",
+      "subject": "檢附本會「116、117年度建築物室內裝修審查工作報名表」（如附件）乙份，請...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5929",
+      "deadline": "2026-12-24",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5929/4d1254a89549bce1a69837c2fde60383"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "subject": "本會116年度會員證已製作完竣，即日起請向本會繳納常年會費並領取會員證，敬請...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5923",
@@ -1157,14 +1169,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5589/c8470e44cf09b0d07730e7f1e7e566c3"
         }
       ]
-    },
-    {
-      "date": "2025-02-06",
-      "subject": "本會114年3月28日(星期五)假高雄漢來飯店巨蛋會館9樓舉行第17屆第2次...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5585",
-      "deadline": "2025-03-31",
-      "attachments": []
     }
   ],
-  "updatedAt": "2026-12-09T01:32:07.883Z"
+  "updatedAt": "2026-12-09T13:58:42.522Z"
 }
