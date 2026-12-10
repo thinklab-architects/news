@@ -1,6 +1,18 @@
 {
   "documents": [
     {
+      "date": "2026-12-10",
+      "subject": "重要訊息【工程造價調整】\n高雄市工程造價調整案已於115年11月24日市政...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5932",
+      "deadline": "2027-01-29",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5932/6428f7b715507ef7a69fdec478d1db01"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "subject": "檢附本會「116、117年度建築物室內裝修審查工作報名表」（如附件）乙份，請...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5929",
@@ -1157,19 +1169,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5599/d41cc6ad2d7fa723a8acb209f1cae854"
         }
       ]
-    },
-    {
-      "date": "2025-02-13",
-      "subject": "本會為協助會員申請換發「建築師開業證書」，凡原領建築師開業證書於114年6月...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5589",
-      "deadline": "",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5589/c8470e44cf09b0d07730e7f1e7e566c3"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-10T04:55:15.030Z"
+  "updatedAt": "2026-12-10T20:27:53.914Z"
 }
