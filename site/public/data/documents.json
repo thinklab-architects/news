@@ -49,6 +49,13 @@
       ]
     },
     {
+      "date": "2026-12-01",
+      "subject": "公告：115年12月27日（日）電影欣賞活動-\"沙丘-第三部\"第二次索票已開...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5934",
+      "deadline": "2026-12-15",
+      "attachments": []
+    },
+    {
       "date": "2026-11-26",
       "subject": "主旨：本會訂於115年12月27日（星期日）舉辦電影欣賞活動，本次放映時間預...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5919",
@@ -1157,19 +1164,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5591/198f839c103f18ec899de8f3a08ba056"
         }
       ]
-    },
-    {
-      "date": "2025-02-18",
-      "subject": "本會114/03/08(星期六)電影欣賞活動-粗獷派建築師(輔導12級)索票...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5599",
-      "deadline": "2025-03-03",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5599/d41cc6ad2d7fa723a8acb209f1cae854"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-14T15:03:52.858Z"
+  "updatedAt": "2026-12-15T12:20:30.804Z"
 }
