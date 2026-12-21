@@ -1,6 +1,18 @@
 {
   "documents": [
     {
+      "date": "2026-12-17",
+      "subject": "本會116年度農曆春節暫停會務時間、建造執照掛號、建築物室內裝修審查案件受理...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5936",
+      "deadline": "2027-02-11",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5936/e4f5a66e1dc735070e200d9b98f263aa"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "subject": "重要訊息【工程造價調整】\n高雄市工程造價調整案已於115年11月24日市政...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5932",
@@ -1152,19 +1164,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5592/46f3a93da45c9f49a85cf81158af16fa"
         }
       ]
-    },
-    {
-      "date": "2025-02-18",
-      "subject": "本會訂於114年3月8日（星期六）舉辦電影欣賞活動，本次放映時間13:30~...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5591",
-      "deadline": "2025-02-26",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5591/198f839c103f18ec899de8f3a08ba056"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-20T22:01:48.449Z"
+  "updatedAt": "2026-12-21T01:44:21.582Z"
 }
