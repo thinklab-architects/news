@@ -1,6 +1,30 @@
 {
   "documents": [
     {
+      "date": "2026-12-22",
+      "subject": "高雄市政府工務局為擴大便民服務，辦理「建築師、技師專業志工免費諮詢服務」，提...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5939",
+      "deadline": "2027-01-08",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5939/a9bc13b62b84f368c80f95264d3f7ef2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "subject": "公告：檢送115年12月27日(日)下午電影欣賞會活動-沙丘：第三部》，索票...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5938",
+      "deadline": "2026-12-27",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5938/9cc3461afde35e75d80d3c1abaeb5905"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "subject": "本會116年度農曆春節暫停會務時間、建造執照掛號、建築物室內裝修審查案件受理...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5936",
@@ -1145,26 +1169,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5600/32cb8801c29cc5439f90effbf0e958e1"
         }
       ]
-    },
-    {
-      "date": "2025-02-25",
-      "subject": "通知：114年3月因舉辦本會第十七屆第二次會員大會，3月份會員座談會停止召開...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5593",
-      "deadline": "2025-03-07",
-      "attachments": []
-    },
-    {
-      "date": "2025-02-24",
-      "subject": "檢送本會福利委員會114年度國外旅遊活動報名簡章、行程簡介及報名表各乙份(如...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5592",
-      "deadline": "2025-03-12",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5592/46f3a93da45c9f49a85cf81158af16fa"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-22T01:07:28.100Z"
+  "updatedAt": "2026-12-22T08:16:00.224Z"
 }
