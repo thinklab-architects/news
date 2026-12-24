@@ -1,6 +1,18 @@
 {
   "documents": [
     {
+      "date": "2026-12-24",
+      "subject": "重要公告：115年12月27日(日)下午14:20分電影欣賞會活動-《沙丘：...",
+      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5940",
+      "deadline": "2026-12-27",
+      "attachments": [
+        {
+          "label": "附檔",
+          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5940/3657d2c8e2e6d2378f07c485c76e9949"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "subject": "高雄市政府工務局為擴大便民服務，辦理「建築師、技師專業志工免費諮詢服務」，提...",
       "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5939",
@@ -1157,19 +1169,7 @@
           "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5601/86e10896d9dba8d06e0a04bb34af86b8"
         }
       ]
-    },
-    {
-      "date": "2025-03-03",
-      "subject": "本會114/03/08(星期六)電影欣賞活動-粗獷派建築師(輔導12級)索票...",
-      "subjectUrl": "https://www.kaa.org.tw/public_list_1_show.php?b=5600",
-      "deadline": "2025-03-08",
-      "attachments": [
-        {
-          "label": "附檔",
-          "url": "https://www.kaa.org.tw/download.php?b=publicdoc/5600/32cb8801c29cc5439f90effbf0e958e1"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-23T21:44:28.177Z"
+  "updatedAt": "2026-12-24T02:06:11.068Z"
 }
